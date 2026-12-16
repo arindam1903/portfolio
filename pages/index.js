@@ -32,7 +32,6 @@ export default function Home() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@arindam_1903" />
         <link rel="icon" href="/arindam_dutta_software_engineer_frontend_developer.ico" />
-        <script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
 
         {/* JSON-LD structured data for Person */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{

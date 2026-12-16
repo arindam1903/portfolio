@@ -16,7 +16,6 @@ const icons = [
     { img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg', name: 'Kubernetes' },
     { img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg', name: 'GitHub Actions' },
     { img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg', name: 'Jest' },
-    { img: 'https://res.cloudinary.com/deznixscd/image/upload/v1693755019/portfolio/logos_git-icon_hds9do.svg', name: 'Git' },
     { img: 'https://cdn.jsdelivr.net/npm/simple-icons@11.2.0/icons/openai.svg', name: 'OpenAI' },
 ]
 
