@@ -3,13 +3,14 @@ import React from "react";
 const projects = [
     {
         name: 'FoodScore',
-        subtitle: 'AI-powered nutrition scoring — LLMs, vision, and microservices',
+        subtitle: 'A side project, in development: nutrition scores for Indian packaged food',
         highlights: [
-            'Building an AI health-tech platform: GPT-4 Vision extracts nutrition data from food labels, FastAPI runs the model pipeline, and Next.js serves the product and API layer',
-            'Designing PostgreSQL schemas with Prisma for users, catalog, and analytics; shipping REST APIs for auth, image processing, and privacy-compliant data aggregation',
-            'Designed a dual-tier data model that separates private user scans from a verified public database, with a custom scoring algorithm based on WHO/ICMR nutritional guidelines',
+            'Scan a food label and GPT-4 Vision reads it; a scoring model based on WHO/ICMR guidelines turns that into a health score',
+            'Next.js + TypeScript for the web app and API layer, with a separate Python FastAPI service for the AI processing',
+            'PostgreSQL with plain SQL through pg (on purpose, to get better at SQL) and Redis for caching',
+            'Private user scans are kept separate from a public database of verified, high-scoring products',
         ],
-        stack: ['GPT-4 Vision', 'OpenAI API', 'Python (FastAPI)', 'Next.js', 'PostgreSQL', 'Docker', 'React Native'],
+        stack: ['Next.js', 'TypeScript', 'Python (FastAPI)', 'PostgreSQL', 'Redis', 'GPT-4 Vision'],
     },
 ]
 
@@ -18,7 +19,7 @@ export default function Projects() {
         <div id="projects_container">
             <div id="redirect-projects">
                 <span className="header-text">Projects</span>
-                <p className="section-intro">AI-driven product work, built as full-stack systems.</p>
+                <p className="section-intro">Things I build outside work, front to back.</p>
             </div>
             {projects.map((project) => (
                 <div className="project-card" key={project.name}>

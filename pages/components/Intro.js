@@ -9,13 +9,13 @@ export default function Intro() {
                 Hi 👋, <br />
                 My name is <br />
                 <span className='name d-block'>Arindam Dutta</span>
-                I build full-stack & AI systems
+                Full-stack, frontend first
             </div>
             <div className="img-section">
                 <Image
                     style={{ borderRadius: '50%' }}
                     fill={true}
-                    alt="Arindam Dutta - Full-stack software engineer building AI systems at Salesforce, Bengaluru"
+                    alt="Arindam Dutta - Frontend-focused full-stack engineer at Salesforce, Bengaluru"
                     src='https://res.cloudinary.com/deznixscd/image/upload/v1693749049/portfolio/arindam_dutta_senior_software_engineer_frontend_developer_informatica_trademo_dhanbad_bengaluru.png'
                 />
             </div>

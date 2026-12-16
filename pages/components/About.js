@@ -7,7 +7,12 @@ const jobExp = [
         company: 'Salesforce',
         location: 'Bengaluru, India',
         duration: 'Mar 2026 - Present',
-        highlights: [],
+        highlights: [
+            'Working across the stack on the Design System team: CI/CD, deployments, backend and AI tooling, alongside frontend',
+            'Built an MCP server that gives AI coding assistants verified docs and source code, with access checks, so generated code matches our real APIs',
+            'Own build and release for 7 repositories: GitHub Actions pipelines, multi-repo releases and Kubernetes deployments, including SSL renewals and monitoring',
+            'Automated dependency upgrades across repos with lockfile sync, validation and rollback',
+        ],
     },
     {
         designation: 'Senior Software Engineer',
@@ -16,9 +21,10 @@ const jobExp = [
         location: 'Bengaluru, India',
         duration: 'Sep 2024 - Feb 2026',
         highlights: [
-            'As part of the Platform R&D team, profiled bottlenecks and shipped systematic performance improvements across 30+ company-wide products',
-            'Built CI/CD quality gates for E2E, unit, and visual regression testing, including automated accessibility checks in GitHub Actions',
-            'Migrated the build pipeline from webpack to Vite, cutting bundle size by 70% and enabling near-instant HMR in local development',
+            'Mostly frontend work on the Design System team: reusable React components, plus performance improvements across 30+ company-wide products',
+            'Migrated the build pipeline from webpack to Vite and Node.js 22, cutting bundle size by about 70% and removing ~12K lines of legacy build code',
+            'Built CI/CD quality gates for E2E, unit and visual regression testing, with Evinced accessibility checks in GitHub Actions',
+            'Fixed security vulnerabilities and cleaned up ~18K lines of legacy package code',
         ],
     },
     {
@@ -28,9 +34,10 @@ const jobExp = [
         location: 'Gurugram, India',
         duration: 'Apr 2021 - Aug 2024',
         highlights: [
-            'As a founding engineer, architected and shipped the product platform end-to-end — authentication, onboarding, and payments',
-            'Scaled a node-based knowledge graph to 10,000+ nodes with virtualization and memoization, reducing render time and removing performance bottlenecks',
-            'Built a user management system with role-based access control (RBAC) serving 500+ users across admin and super-admin tiers',
+            'Part of the founding team: built the platform end to end, including auth, onboarding and Stripe payments',
+            'Built role-based access control for 500+ users across admin and super-admin tiers',
+            'Cut knowledge-graph render time by about 70% for 10K+ nodes using virtualisation and memoisation',
+            'Top Performer Award, Q4 2022',
         ],
     },
 ]
@@ -66,7 +73,7 @@ export default function About() {
         <div id='redirect-about'>
             <span className="header-text">About Me</span>
             <p>
-                Full-stack software engineer with 5+ years of experience shipping scalable product platforms, now focused on AI-driven systems. I own features end-to-end — APIs, data models, LLM/vision pipelines, and product surfaces — across startup and enterprise environments.
+                I'm a full-stack engineer who's most at home on the frontend. I've spent about six years building with React, TypeScript and Next.js, first as part of the founding team at Trademo, then on the design system team at Informatica. Since Informatica became part of Salesforce, I've been working much more across the stack: builds and releases, Kubernetes deployments, backend code, and an MCP server that gives AI coding assistants real context from our docs and code. What I enjoy most is following a problem from the UI all the way down to how it's built, shipped and run.
             </p>
         </div>
         <div>

@@ -11,19 +11,19 @@ export default function Home() {
   return (
     <div id='home_container'>
       <Head>
-        <title>Arindam Dutta | Full-Stack Software Engineer · AI Systems</title>
+        <title>Arindam Dutta | Frontend-focused Full-Stack Engineer</title>
         <meta
           name="description"
-          content="Full-stack software engineer building AI-driven systems — LLMs, vision APIs, and product platforms. 5+ years of experience. Member of Technical Staff at Salesforce, Bengaluru."
+          content="Frontend-focused full-stack engineer with about six years of experience in React, TypeScript and Next.js, now working across CI/CD, Kubernetes, backend and AI tooling. Member of Technical Staff at Salesforce, Bengaluru."
           key="desc"
         />
         <link rel="canonical" href="https://arindamdutta.in" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://arindamdutta.in" />
-        <meta property="og:title" content="Arindam Dutta | Full-Stack Software Engineer · AI Systems" />
+        <meta property="og:title" content="Arindam Dutta | Frontend-focused Full-Stack Engineer" />
         <meta
           property="og:description"
-          content="Full-stack software engineer building AI-driven systems — LLMs, vision APIs, and scalable product platforms."
+          content="Frontend-focused full-stack engineer: React, TypeScript and Next.js, plus CI/CD, Kubernetes, backend and AI tooling."
         />
         <meta
           property="og:image"
@@ -47,26 +47,28 @@ export default function Home() {
               "https://www.linkedin.com/in/arindam1903/",
               "https://twitter.com/arindam_1903"
             ],
-            "jobTitle": "Full-Stack Software Engineer",
+            "jobTitle": "Member of Technical Staff",
             "worksFor": {
               "@type": "Organization",
               "name": "Salesforce"
             },
             "email": "arindam408@gmail.com",
-            "description": "Full-stack software engineer building AI-driven systems with LLMs, vision APIs, and scalable product platforms.",
+            "description": "Frontend-focused full-stack engineer working across React, TypeScript, Next.js, CI/CD, Kubernetes, backend and AI tooling.",
             "knowsAbout": [
-              "Artificial Intelligence",
-              "Large Language Models",
-              "OpenAI API",
-              "Computer Vision",
+              "React",
+              "TypeScript",
+              "Next.js",
+              "Design Systems",
+              "Web Accessibility",
+              "Node.js",
               "Python",
               "FastAPI",
-              "TypeScript",
-              "Node.js",
               "PostgreSQL",
-              "System Design",
               "REST APIs",
-              "Microservices"
+              "CI/CD",
+              "Kubernetes",
+              "Model Context Protocol",
+              "Large Language Models"
             ],
             "alumniOf": {
               "@type": "CollegeOrUniversity",
